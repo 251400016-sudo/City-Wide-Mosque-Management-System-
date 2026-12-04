@@ -1,0 +1,501 @@
+body,html,#maindiv{
+    height: 100%;
+    width: 100%;
+}nav{
+    height: 10%;
+    width: 100%;
+    background-image: url(fedf.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+}#secondpage{
+    height: 100%;
+    width: 100%;
+}
+#search{
+    height: 30%;
+    width: 100%;
+    background-color: palevioletred;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image: url(Emerald\ Mosque\ Garden\ Template\(1\).png);
+     display: flex;
+    align-items: center;
+}#icons {
+    height: 15%;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #F9F0E1;
+    padding: 0 2%;
+    box-sizing: border-box;
+    gap: 15px;
+}#events {
+    height: 75%;
+    width: 100%;
+    background-color: #F9F0E1;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 10px 3%;
+    box-sizing: border-box;
+    gap: 15px;
+}
+
+#toprow {
+    height: 58%;
+    width: 100%;
+
+    display: flex;
+    gap: 15px;
+}
+
+#bottomrow {
+    height: 42%;
+    width: 100%;
+
+    display: flex;
+    gap: 15px;
+}#logo{
+    width: 38%;
+    height: 100%;
+    
+}.menu{
+    height: 100%;
+    width: 7%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+
+}#register {
+    height: 100%;
+    width: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(255, 255, 255);
+   text-decoration: none;
+   font: 40px;
+}#logodiv1{
+    height: 50%;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    font-size: 30px;
+    margin-left: 5%;
+    color: white;
+    font-weight: bold;
+    margin-top: 5px;
+}#logodiv2{
+    height: 50%;
+    width: 100%;
+    margin-left: 8%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    color: rgb(216, 216, 104);
+}.menu span {
+    padding: 10px 15px;
+    border-radius: 12px;
+    transition: 0.3s ease;
+    cursor: pointer;
+}.menu span:hover {
+    background-color: #F4C15D;
+    color: #003B28;
+}
+#register span {
+    padding: 10px 18px;
+    border: 2px solid transparent;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    text-decoration: none;
+    color: white;
+}#register span:hover {
+    border-color: #ffffff;
+}#searchdiv1{
+    width: 40%;
+    height: 100%;
+    margin-left: 7%;
+}#searchdiv1 {
+    width: 55%;
+    height: auto;
+    margin-left: 5.5%;
+    color: white;
+}
+
+#searchdiv1 h2 {
+    font-size: 35px;
+    font-weight: normal;
+    margin: 0;
+}
+
+#searchdiv1 h1 {
+    font-size: 43px;
+    margin: 0;
+}
+
+#searchdiv1 h3 {
+    font-size: 25px;
+    color: #F4C15D;
+    margin: 5px 0;
+}
+
+#searchdiv1 h4 {
+    font-size: 19px;
+    margin: 5px 0 15px;
+}#searchbar {
+    width: 70%;
+    height: 48px;
+
+    background-color: white;
+    border-radius: 30px;
+
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+#searchicon {
+    font-size: 25px;
+    color: #003B28;
+    padding: 0 15px;
+}
+
+#searchbar input {
+    flex: 1;
+    height: 100%;
+
+    border: none;
+    outline: none;
+
+    font-size: 14px;
+    min-width: 0;
+}
+
+#searchbtn {
+    width: 100px;
+    height: 100%;
+
+    background-color: #003B28;
+    color: white;
+
+    border: 2px solid white;
+    border-radius: 30px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#searchbtn:hover {
+    background-color: #F4C15D;
+    color: #003B28;
+}.icondiv {
+    height: 75%;
+    width: 25%;
+    background-color: #FFFDF9;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.icondiv:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+}.iconcircle {
+    height: 65px;
+    width: 65px;
+    min-width: 65px;
+
+    background-color: #005238;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 30px;
+}.icontext {
+    font-size: 17px;
+    font-weight: bold;
+    color: #151515;
+}.arrow {
+    font-size: 24px;
+    color: #003B28;
+    font-weight: bold;
+}#mosques {
+    height: 100%;
+    width: 60%;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px #ccc;
+}
+
+#mosquecards {
+    height: 88%;
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    padding: 10px;
+}
+
+.mosquecard {
+    width: 33.33%;
+    background-color: #FFFCF7;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px #ccc;
+    padding: 8px;
+    box-sizing: border-box;
+}
+
+.mosquecard img {
+    width: 100%;
+    height: 95px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.mosquecard h3 {
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+.mosquecard p {
+    margin: 5px 0;
+    font-size: 12px;
+    color: #555;
+}
+
+.mosquecard button {
+    display: block;
+    margin: 5px auto;
+    background-color: #00452E;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 7px 20px;
+    cursor: pointer;
+}#upcoming {
+    height: 100%;
+    width: 40%;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px #ccc;
+}
+
+.eventcard {
+    height: 42%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 12px;
+    border-bottom: 1px solid #eee;
+}
+
+.eventcard img {
+    width: 110px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.eventinfo {
+    flex: 1;
+}
+
+.eventinfo h3 {
+    font-size: 15px;
+    margin: 3px 0;
+}
+
+.eventinfo p {
+    font-size: 12px;
+    color: #555;
+    margin: 7px 0;
+}
+
+.eventcard button {
+    background-color: #F4C15D;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}.boxtitle {
+    height: 40px;
+    width: 100%;
+
+    background-color: #00452E;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 15px;
+    box-sizing: border-box;
+
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.boxtitle span {
+    font-size: 13px;
+    cursor: pointer;
+}.bottomcard {
+    height: 100%;
+    width: 33.33%;
+
+    background-color: #FFF9EE;
+    border-radius: 12px;
+    overflow: hidden;
+
+    box-shadow: 0 2px 6px #ccc;
+}
+
+.donationcontent {
+    padding: 10px;
+    text-align: center;
+}
+
+.donationcontent p {
+    margin: 5px;
+    font-size: 13px;
+}
+
+.donationcontent h2 {
+    margin: 5px;
+    font-size: 21px;
+}
+
+.donationcontent h2 span {
+    color: green;
+    font-size: 14px;
+}
+
+.progress {
+    width: 100%;
+    height: 9px;
+    background-color: #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 8px 0;
+}
+
+.progressfill {
+    width: 63%;
+    height: 100%;
+    background-color: #16A34A;
+    border-radius: 10px;
+}
+
+.donationcontent h3 {
+    text-align: right;
+    font-size: 14px;
+    margin: 3px;
+}
+
+.bottomcard button {
+    background-color: #00452E;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 9px 20px;
+    cursor: pointer;
+    font-weight: bold;
+}.constructioncontent {
+    display: flex;
+    gap: 12px;
+    padding: 10px;
+}
+
+.constructioncontent img {
+    width: 45%;
+    height: 115px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+.constructioncontent h3 {
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.constructioncontent p {
+    font-size: 12px;
+    margin: 8px 0;
+}
+
+.constructionfill {
+    width: 70%;
+    height: 100%;
+    background-color: #16A34A;
+    border-radius: 10px;
+}
+
+.constructioncontent button {
+    background-color: #F4C15D;
+    color: black;
+}.sermoncontent {
+    padding: 10px 15px;
+}
+
+.sermoncontent h3 {
+    font-size: 15px;
+    margin: 5px 0;
+}
+
+.sermoncontent p {
+    font-size: 13px;
+    margin: 10px 0;
+}#toprow {
+    width: 100%;
+    height: 58%;
+
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: stretch;
+
+    gap: 15px;
+    box-sizing: border-box;
+}
+
+#mosques {
+    flex: 3;
+    width: auto;
+    min-width: 0;
+    height: 100%;
+}
+
+#upcoming {
+    flex: 2;
+    width: auto;
+    min-width: 0;
+    height: 100%;
+}
+
+
+
